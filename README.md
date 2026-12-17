@@ -1,2 +1,2 @@
 # workshop
-full stack 
+full stack
